@@ -1,0 +1,10 @@
+# ============================================================
+# requirements.txt — Python dependencies
+# ============================================================
+# BEST PRACTICE: Pin your dependencies so the project runs
+# the same way on every machine and in CI.
+# ============================================================
+
+playwright>=1.43.0
+pytest>=8.0.0
+pytest-playwright>=0.5.0    # Official Playwright pytest plugin (optional but useful)
